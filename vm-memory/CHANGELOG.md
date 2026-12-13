@@ -2,6 +2,12 @@
 
 ## Upcoming Release
 
+### Added
+
+- Implement `ReadVolatile` and `WriteVolatile` for `File` and `Stdout` on
+  Windows, through the file handle. The `rawfd` feature, which is in the
+  default features, no longer stops a Windows build.
+
 ### Changed
 
 - \[[#132](https://github.com/rust-vmm/rust-vmm/pull/132)\] Add fast paths for
